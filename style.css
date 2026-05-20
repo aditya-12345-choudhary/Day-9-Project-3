@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #d6ab6a;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+}
+
+.map-container {
+  width: 700px;
+  background-color: #ead8b0;
+
+  border: 6px solid #6b431d;
+  border-radius: 15px;
+
+  padding: 30px;
+
+  box-shadow: 10px 10px 20px rgba(0,0,0,0.3);
+}
+
+.skull {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+/* Step 1: Make the title shout in CAPITALS */
+.map-title {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+
+  color: #3b220c;
+}
+
+.subtitle {
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 40px;
+
+  font-style: italic;
+  font-size: 18px;
+
+  color: #9b6c42;
+}
+
+.line {
+  border-top: 3px dashed #6b431d;
+  margin-bottom: 40px;
+}
+
+.location {
+  font-size: 22px;
+  margin: 35px 0;
+  color: #3b220c;
+}
+
+/* Step 2: Cross out the fake locations */
+.fake-location {
+  text-decoration: line-through;
+}
+
+/* Step 3: Underline the real treasure location */
+.real-location {
+  font-weight: bold;
+  color: #c8a000;
+  text-decoration: underline;
+}
